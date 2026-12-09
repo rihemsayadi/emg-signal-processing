@@ -64,8 +64,6 @@ emg_analysis.m    MATLAB analysis
  results/         Original contraction summaries
 ```
 
-The contraction summaries are retained as original lab exports; they may reflect a different analysis revision from the figures.
-
 ## Running the analysis
 
 Requires MATLAB with Signal Processing Toolbox. From the repository root, run `emg_analysis.m`. Place the original input CSV files in `data/` with names `leftarmdata_Lab4.csv` and `rightarmdata_lab4.csv`. Required columns are `ECG1` and `Grip Strength Sensor`. The script exports five PNG figures into `figures/`.
